@@ -1,0 +1,168 @@
+{
+  "platform": "OpenAI Whisper",
+  "model": "whisper-1",
+  "test_type": "original",
+  "audio_modification": "none",
+  "price_per_minute_usd": 0.006,
+  "transcriptions": [
+    {
+      "file": "english_long.wav",
+      "duration_seconds": 19.98,
+      "transcription_time_seconds": 5.816,
+      "reference_normalized": "it isn't alone though experimentation and an experiment is a test that is used to eliminate one or more of the possible hypotheses asking questions and making observations also guide scientific research",
+      "reference_raw": "It isn\u2019t alone though, experimentation, and an experiment is a test that is used to eliminate one or more of the possible hypotheses, asking questions, and making observations also guide scientific research.",
+      "transcribed_text": "It isn't alone though, experimentation, and an experiment is a test that is used to eliminate one or more of the possible hypotheses asking questions and making observations also guide scientific research.",
+      "wer_normalized": 0.0,
+      "wer_raw": 1.45,
+      "cost_usd": 0.001998
+    },
+    {
+      "file": "english_medium.wav",
+      "duration_seconds": 15.0,
+      "transcription_time_seconds": 3.501,
+      "reference_normalized": "usa gymnastics and the usoc have the same goal making the sport of gymnastics and others as safe as possible for athletes to follow their dreams in a safe positive and empowered environment",
+      "reference_raw": "USA Gymnastics and the USOC have the same goal \u2014 making the sport of gymnastics, and others, as safe as possible for athletes to follow their dreams in a safe, positive and empowered environment.",
+      "transcribed_text": "USA Gymnastics and the USOC have the same goal, making the sport of gymnastics and others as safe as possible for athletes to follow their dreams in a safe, positive, and empowered environment.",
+      "wer_normalized": 0.0,
+      "wer_raw": 2.56,
+      "cost_usd": 0.0015
+    },
+    {
+      "file": "english_short.wav",
+      "duration_seconds": 10.02,
+      "transcription_time_seconds": 1.924,
+      "reference_normalized": "congress began funding the obscenity initiative in fiscal 2005 and specified that the fbi must devote 10 agents to adult pornography",
+      "reference_raw": "Congress began funding the obscenity initiative in fiscal 2005 and specified that the FBI must devote 10 agents to adult pornography.",
+      "transcribed_text": "Congress began funding the Obscenity Initiative in fiscal 2005 and specified that the FBI must devote 10 agents to adult pornography.",
+      "wer_normalized": 0.0,
+      "wer_raw": 1.5,
+      "cost_usd": 0.001002
+    },
+    {
+      "file": "english_very_long.wav",
+      "duration_seconds": 25.68,
+      "transcription_time_seconds": 5.702,
+      "reference_normalized": "appropriate use of blogs can empower students to become more analytical and critical; through actively responding to internet materials students can define their positions in the context of others' writings as well as outline their own perspectives on particular issues oravec 2002",
+      "reference_raw": "Appropriate use of blogs \"can empower students to become more analytical and critical; through actively responding to Internet materials, students can define their positions in the context of others' writings as well as outline their own perspectives on particular issues (Oravec, 2002).",
+      "transcribed_text": "Appropriate use of blogs can empower students to become more analytical and critical. Through actively responding to internet materials, students can define their positions in the context of others. Writing is well outlined with their perspectives on particular issues. Procter 2002",
+      "wer_normalized": 47.62,
+      "wer_raw": 10.8,
+      "cost_usd": 0.002568
+    },
+    {
+      "file": "english_very_short.wav",
+      "duration_seconds": 4.98,
+      "transcription_time_seconds": 1.161,
+      "reference_normalized": "for the springboks it ended a five-match losing streak",
+      "reference_raw": "For the Springboks, it ended a five-match losing streak.",
+      "transcribed_text": "For the Springboks, it ended a five-match losing streak.",
+      "wer_normalized": 0.0,
+      "wer_raw": 0.0,
+      "cost_usd": 0.000498
+    },
+    {
+      "file": "french_long.wav",
+      "duration_seconds": 23.7,
+      "transcription_time_seconds": 5.221,
+      "reference_normalized": "des chercheurs de l'universit\u00e9 de princeton aux \u00e9tats-unis et de l'universit\u00e9 d'uppsala en su\u00e8de ont indiqu\u00e9 que la nouvelle esp\u00e8ce avait \u00e9volu\u00e9 en seulement deux g\u00e9n\u00e9rations bien que ce processus ait \u00e9t\u00e9 estim\u00e9 beaucoup plus long suite \u00e0 la reproduction entre un pinson de darwin end\u00e9mique geospiza fortis et le pinson immigrant \u00e0 bec conique geospiza conirostris",
+      "reference_raw": "Des chercheurs de l'universit\u00e9 de Princeton aux \u00c9tats-Unis et de l'universit\u00e9 d'Uppsala en Su\u00e8de ont indiqu\u00e9 que la nouvelle esp\u00e8ce avait \u00e9volu\u00e9 en seulement deux g\u00e9n\u00e9rations, bien que ce processus ait \u00e9t\u00e9 estim\u00e9 beaucoup plus long, suite \u00e0 la reproduction entre un pinson de Darwin end\u00e9mique, Geospiza fortis, et le pinson immigrant \u00e0 bec conique, Geospiza conirostris.",
+      "transcribed_text": "Des chercheurs de l'Universit\u00e9 de Princeton aux Etats-Unis et de l'Universit\u00e9 d'Uppsala en Su\u00e8de ont indiqu\u00e9 que la nouvelle esp\u00e8ce avait \u00e9volu\u00e9 en seulement deux g\u00e9n\u00e9rations, bien que ce processus ait \u00e9t\u00e9 estim\u00e9 beaucoup plus long, suite \u00e0 la reproduction entre un pinson de Darwin end\u00e9mique, Jospisa fortis, et le pinson immigrant Abeck conique, Jospisa conis rostris.",
+      "wer_normalized": 21.05,
+      "wer_raw": 3.78,
+      "cost_usd": 0.00237
+    },
+    {
+      "file": "french_medium.wav",
+      "duration_seconds": 15.0,
+      "transcription_time_seconds": 15.07,
+      "reference_normalized": "la chine ancienne avait une fa\u00e7on unique de montrer les diff\u00e9rentes \u00e9poques chaque \u00e9tape de la chine ou chaque famille qui \u00e9tait au pouvoir \u00e9tait une dynastie distincte",
+      "reference_raw": "La Chine ancienne avait une fa\u00e7on unique de montrer les diff\u00e9rentes \u00e9poques ; chaque \u00e9tape de la Chine ou chaque famille qui \u00e9tait au pouvoir \u00e9tait une dynastie distincte.",
+      "transcribed_text": "La Chine ancienne avait une fa\u00e7on unique de montrer les diff\u00e9rentes \u00e9poques. Chaque \u00e9tape de la Chine, o\u00f9 chaque famille qui \u00e9tait au pouvoir \u00e9tait une dynastie distincte.",
+      "wer_normalized": 3.57,
+      "wer_raw": 2.92,
+      "cost_usd": 0.0015
+    },
+    {
+      "file": "french_short.wav",
+      "duration_seconds": 9.96,
+      "transcription_time_seconds": 1.732,
+      "reference_normalized": "les sc\u00e8nes sont affich\u00e9es sur les pyramides et les diff\u00e9rentes pyramides sont \u00e9clair\u00e9es",
+      "reference_raw": "Les sc\u00e8nes sont affich\u00e9es sur les pyramides et les diff\u00e9rentes pyramides sont \u00e9clair\u00e9es.",
+      "transcribed_text": "Les sc\u00e8nes sont affich\u00e9es sur des pyramides et les diff\u00e9rentes pyramides sont \u00e9clair\u00e9es.",
+      "wer_normalized": 7.69,
+      "wer_raw": 1.14,
+      "cost_usd": 0.000996
+    },
+    {
+      "file": "german_long.wav",
+      "duration_seconds": 25.14,
+      "transcription_time_seconds": 5.016,
+      "reference_normalized": "die stadt ist auch der ausgangspunkt f\u00fcr die besteigung des vulkans nyiragongo sowie f\u00fcr einige der billigsten berggorilla-trackingtouren in afrika",
+      "reference_raw": "Die Stadt ist auch der Ausgangspunkt f\u00fcr die Besteigung des Vulkans Nyiragongo sowie f\u00fcr einige der billigsten Berggorilla-Trackingtouren in Afrika.",
+      "transcribed_text": "Die Stadt ist auch der Ausgangspunkt f\u00fcr die Besteigung des Vulkans in Jiragongo, sowie f\u00fcr einige der billigsten Berg-Gorilla-Trekking-Touren in Afrika.",
+      "wer_normalized": 25.0,
+      "wer_raw": 7.43,
+      "cost_usd": 0.002514
+    },
+    {
+      "file": "german_medium.wav",
+      "duration_seconds": 15.0,
+      "transcription_time_seconds": 3.221,
+      "reference_normalized": "die stornierungsrichtlinien variieren aber ab ende m\u00e4rz galten die meisten stornierungsrichtlinien wegen des coronavirus nicht bis zum juli 2020 f\u00fcr den die olympischen spiele geplant waren",
+      "reference_raw": "Die Stornierungsrichtlinien variieren, aber ab Ende M\u00e4rz galten die meisten Stornierungsrichtlinien wegen des Coronavirus nicht bis zum Juli 2020, f\u00fcr den die Olympischen Spiele geplant waren.",
+      "transcribed_text": "Die Stornierungsrichtlinien variieren, aber ab Ende M\u00e4rz galten die meisten Stornierungsrichtlinien wegen des Coronavirus nicht bis zum Juni 2020, vor denen die Olympischen Spiele geplant waren.",
+      "wer_normalized": 19.23,
+      "wer_raw": 2.6,
+      "cost_usd": 0.0015
+    },
+    {
+      "file": "german_short.wav",
+      "duration_seconds": 10.02,
+      "transcription_time_seconds": 2.988,
+      "reference_normalized": "am sp\u00e4ten sonntag k\u00fcndigte der pr\u00e4sident der vereinigten staaten donald trump in einer durch den pressesekret\u00e4r verlesenen erkl\u00e4rung an dass die us-truppen syrien verlassen w\u00fcrden",
+      "reference_raw": "Am sp\u00e4ten Sonntag k\u00fcndigte der Pr\u00e4sident der Vereinigten Staaten, Donald Trump, in einer durch den Pressesekret\u00e4r verlesenen Erkl\u00e4rung an, dass die US-Truppen Syrien verlassen w\u00fcrden.",
+      "transcribed_text": "Am sp\u00e4ten Sonntag k\u00fcndigte der Pr\u00e4sident der Vereinigten Staaten Donald Trump in einer durch den Pressesekret\u00e4r verlesenen Erkl\u00e4rung an, dass die US-Truppen Syrien verlassen w\u00fcrden.",
+      "wer_normalized": 0.0,
+      "wer_raw": 1.09,
+      "cost_usd": 0.001002
+    },
+    {
+      "file": "spanish_long.wav",
+      "duration_seconds": 24.96,
+      "transcription_time_seconds": 4.858,
+      "reference_normalized": "por ejemplo todos los a\u00f1os los alumnos de la escuela bennet en carolina del norte dise\u00f1an una p\u00e1gina web acerca de su viaje a la capital del estado y cada a\u00f1o la p\u00e1gina se actualiza pero se conservan en l\u00ednea las versiones previas que en la forma de \u00e1lbum de recuerdos",
+      "reference_raw": "Por ejemplo, todos los a\u00f1os, los alumnos de la escuela Bennet en Carolina del Norte dise\u00f1an una p\u00e1gina web acerca de su viaje a la capital del Estado y cada a\u00f1o la p\u00e1gina se actualiza, pero se conservan en l\u00ednea las versiones previas que en la forma de \u00e1lbum de recuerdos.",
+      "transcribed_text": "Por ejemplo, todos los a\u00f1os los alumnos de la escuela Bennett en Carolina del Norte dise\u00f1an una p\u00e1gina web acerca de su viaje a la capital del estado, y cada a\u00f1o la p\u00e1gina se actualiza pero se conservan en l\u00ednea las versiones previas en la forma de \u00e1lbum de recuerdos.",
+      "wer_normalized": 9.8,
+      "wer_raw": 3.31,
+      "cost_usd": 0.002496
+    },
+    {
+      "file": "spanish_medium.wav",
+      "duration_seconds": 15.0,
+      "transcription_time_seconds": 3.68,
+      "reference_normalized": "pero debido a su ubicaci\u00f3n en los \u00abtr\u00f3picos altos\u00bb a unos pocos grados al norte del ecuador usted deber\u00e1 lidiar siempre con el calor y cuando el cielo est\u00e1 despejado con el sol fuerte lo que sucede con menor frecuencia",
+      "reference_raw": "Pero, debido a su ubicaci\u00f3n en los \u00abtr\u00f3picos altos\u00bb, a unos pocos grados al norte del ecuador, usted deber\u00e1 lidiar siempre con el calor y, cuando el cielo est\u00e1 despejado, con el sol fuerte, lo que sucede con menor frecuencia.",
+      "transcribed_text": "Pero, debido a su ubicaci\u00f3n en los tr\u00f3picos altos, a unos pocos grados al norte del ecuador, usted deber\u00e1 lidiar siempre con el calor, y cuando el cielo est\u00e1 despejado, con el sol fuerte, lo que sucede con menor frecuencia.",
+      "wer_normalized": 5.0,
+      "wer_raw": 1.78,
+      "cost_usd": 0.0015
+    },
+    {
+      "file": "spanish_short.wav",
+      "duration_seconds": 10.02,
+      "transcription_time_seconds": 2.338,
+      "reference_normalized": "hacia 1976 ya se hab\u00eda restaurado el treinta por ciento del machu picchu y los trabajos contin\u00faan en la actualidad",
+      "reference_raw": "Hacia 1976 ya se hab\u00eda restaurado el treinta por ciento del Machu Picchu y los trabajos contin\u00faan en la actualidad.",
+      "transcribed_text": "Hacia 1976 ya se hab\u00eda restaurado el 30% del Machu Picchu y los trabajos contin\u00faan en la actualidad.",
+      "wer_normalized": 90.0,
+      "wer_raw": 15.65,
+      "cost_usd": 0.001002
+    }
+  ],
+  "summary": {
+    "total_files": 14,
+    "failed_files": 0,
+    "total_transcription_time_seconds": 72.02
+  }
+}

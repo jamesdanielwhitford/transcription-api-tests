@@ -1,0 +1,58 @@
+{
+  "english_very_short": {
+    "prompt": "This is a sports commentary about rugby and the Springboks team.",
+    "context_bias": ["Springboks", "rugby", "streak", "match"]
+  },
+  "english_short": {
+    "prompt": "This is a news report about FBI funding and obscenity enforcement by Congress.",
+    "context_bias": ["Congress", "FBI", "obscenity", "fiscal", "pornography", "agents"]
+  },
+  "english_medium": {
+    "prompt": "This is about USA Gymnastics, the USOC, and athlete safety in sports organizations.",
+    "context_bias": ["Gymnastics", "USOC", "athletes", "empowered", "environment"]
+  },
+  "english_long": {
+    "prompt": "This is an educational text about the scientific method, experimentation, hypotheses, and scientific research.",
+    "context_bias": ["experimentation", "hypotheses", "observations", "scientific"]
+  },
+  "english_very_long": {
+    "prompt": "This is an academic text about blogs in education, student empowerment, and analytical thinking. It references Oravec 2002.",
+    "context_bias": ["blogs", "analytical", "Oravec", "empowerment", "perspectives", "Internet"]
+  },
+  "spanish_short": {
+    "prompt": "Este es un texto sobre la restauraci\u00f3n de Machu Picchu en Per\u00fa desde 1976.",
+    "context_bias": ["Picchu", "restaurado", "trabajos", "actualidad"]
+  },
+  "spanish_medium": {
+    "prompt": "Este es un texto sobre el clima tropical en los tr\u00f3picos altos cerca del ecuador.",
+    "context_bias": ["tr\u00f3picos", "ecuador", "despejado", "frecuencia"]
+  },
+  "spanish_long": {
+    "prompt": "Este es un texto sobre educaci\u00f3n, p\u00e1ginas web escolares, y la escuela Bennet en Carolina del Norte.",
+    "context_bias": ["Bennet", "Carolina", "p\u00e1gina", "\u00e1lbum", "recuerdos"]
+  },
+  "french_short": {
+    "prompt": "Ce texte parle des pyramides et de leurs sc\u00e8nes illumin\u00e9es.",
+    "context_bias": ["pyramides", "sc\u00e8nes", "affich\u00e9es", "\u00e9clair\u00e9es"]
+  },
+  "french_medium": {
+    "prompt": "Ce texte parle de la Chine ancienne, des dynasties, et des diff\u00e9rentes \u00e9poques de pouvoir.",
+    "context_bias": ["Chine", "dynastie", "\u00e9poques", "pouvoir"]
+  },
+  "french_long": {
+    "prompt": "Ce texte parle de chercheurs de Princeton et Uppsala \u00e9tudiant l'\u00e9volution des pinsons de Darwin et Geospiza.",
+    "context_bias": ["Princeton", "Uppsala", "Geospiza", "Darwin", "pinson", "conirostris"]
+  },
+  "german_short": {
+    "prompt": "Dieser Text handelt von einer Ank\u00fcndigung von Pr\u00e4sident Trump \u00fcber den Abzug der US-Truppen aus Syrien.",
+    "context_bias": ["Trump", "US-Truppen", "Syrien", "Pressesekret\u00e4r"]
+  },
+  "german_medium": {
+    "prompt": "Dieser Text handelt von Stornierungsrichtlinien w\u00e4hrend des Coronavirus und den Olympischen Spielen 2020.",
+    "context_bias": ["Stornierungsrichtlinien", "Coronavirus", "Olympischen"]
+  },
+  "german_long": {
+    "prompt": "Dieser Text handelt von einer Stadt als Ausgangspunkt f\u00fcr Berggorilla-Tracking und den Vulkan Nyiragongo in Afrika.",
+    "context_bias": ["Nyiragongo", "Berggorilla", "Trackingtouren", "Afrika", "Vulkan"]
+  }
+}

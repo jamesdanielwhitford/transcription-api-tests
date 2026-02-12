@@ -1,0 +1,10 @@
+openai
+groq
+mistralai
+python-dotenv
+python-Levenshtein
+matplotlib
+seaborn
+pandas
+numpy
+tabulate

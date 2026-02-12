@@ -1,0 +1,562 @@
+{
+  "metadata": {
+    "generated": "2026-02-10",
+    "description": "Machine-readable data underlying all graphs and tables",
+    "languages": [
+      "english",
+      "spanish",
+      "french",
+      "german"
+    ],
+    "audio_files": 14,
+    "platforms": [
+      "openai",
+      "groq",
+      "mistral"
+    ]
+  },
+  "graph_1_platform_comparison": {
+    "title": "Platform Comparison: Accuracy, Cost, and Speed",
+    "chart_type": "three_panel_bar_chart",
+    "description": "Three separate bar charts showing accuracy, cost per hour, and processing speed for each platform",
+    "panel_1": {
+      "title": "Accuracy",
+      "y_axis": "Accuracy (%)",
+      "data": [
+        {
+          "platform": "OpenAI",
+          "accuracy_percent": 83.64571428571429,
+          "wer_normalized": 16.354285714285716,
+          "color": "#2ecc71"
+        },
+        {
+          "platform": "Groq",
+          "accuracy_percent": 83.08928571428572,
+          "wer_normalized": 16.910714285714285,
+          "color": "#e74c3c"
+        },
+        {
+          "platform": "Mistral",
+          "accuracy_percent": 85.36857142857143,
+          "wer_normalized": 14.631428571428572,
+          "color": "#3498db"
+        }
+      ]
+    },
+    "panel_2": {
+      "title": "Cost per Hour",
+      "y_axis": "Cost per Hour (USD)",
+      "data": [
+        {
+          "platform": "OpenAI",
+          "cost_per_hour": 0.36,
+          "color": "#2ecc71"
+        },
+        {
+          "platform": "Groq",
+          "cost_per_hour": 0.0402,
+          "color": "#e74c3c"
+        },
+        {
+          "platform": "Mistral",
+          "cost_per_hour": 0.18,
+          "color": "#3498db"
+        }
+      ]
+    },
+    "panel_3": {
+      "title": "Processing Speed",
+      "y_axis": "Speed (\u00d7 real-time)",
+      "data": [
+        {
+          "platform": "OpenAI",
+          "speed_realtime_factor": 4.2520110473229416,
+          "color": "#2ecc71"
+        },
+        {
+          "platform": "Groq",
+          "speed_realtime_factor": 16.35164509636095,
+          "color": "#e74c3c"
+        },
+        {
+          "platform": "Mistral",
+          "speed_realtime_factor": 11.423893624115149,
+          "color": "#3498db"
+        }
+      ]
+    }
+  },
+  "graph_2_optimization_openai": {
+    "title": "OpenAI Whisper - Optimization Impact",
+    "platform": "OpenAI Whisper",
+    "x_axis": "Audio Modification",
+    "y_axis_left": "WER (%)",
+    "y_axis_right": "Relative Cost (% of original)",
+    "data": [
+      {
+        "modification": "Original",
+        "wer_normalized": 16.354285714285716,
+        "relative_cost_percent": 100
+      },
+      {
+        "modification": "Context Prompt",
+        "wer_normalized": 12.571428571428571,
+        "relative_cost_percent": 100.0
+      },
+      {
+        "modification": "2x Speed",
+        "wer_normalized": 24.720714285714283,
+        "relative_cost_percent": 50.0178205470908
+      },
+      {
+        "modification": "Silence Removed",
+        "wer_normalized": 74.87857142857143,
+        "relative_cost_percent": 83.17740354628887
+      },
+      {
+        "modification": "Combined",
+        "wer_normalized": 83.75357142857143,
+        "relative_cost_percent": 41.61988773055333
+      }
+    ]
+  },
+  "graph_3_optimization_groq": {
+    "title": "Groq Whisper Large v3 Turbo - Optimization Impact",
+    "platform": "Groq Whisper Large v3 Turbo",
+    "x_axis": "Audio Modification",
+    "y_axis_left": "WER (%)",
+    "y_axis_right": "Relative Cost (% of original)",
+    "data": [
+      {
+        "modification": "Original",
+        "wer_normalized": 16.910714285714285,
+        "relative_cost_percent": 100
+      },
+      {
+        "modification": "Context Prompt",
+        "wer_normalized": 12.54642857142857,
+        "relative_cost_percent": 100.0
+      },
+      {
+        "modification": "2x Speed",
+        "wer_normalized": 24.655,
+        "relative_cost_percent": 50.01782054709079
+      },
+      {
+        "modification": "Silence Removed",
+        "wer_normalized": 71.84928571428571,
+        "relative_cost_percent": 83.17740354628886
+      },
+      {
+        "modification": "Combined",
+        "wer_normalized": 110.94142857142857,
+        "relative_cost_percent": 41.61988773055333
+      }
+    ]
+  },
+  "graph_4_optimization_mistral": {
+    "title": "Mistral Voxtral Mini - Optimization Impact",
+    "platform": "Mistral Voxtral Mini",
+    "x_axis": "Audio Modification",
+    "y_axis_left": "WER (%)",
+    "y_axis_right": "Relative Cost (% of original)",
+    "data": [
+      {
+        "modification": "Original",
+        "wer_normalized": 14.631428571428572,
+        "relative_cost_percent": 100
+      },
+      {
+        "modification": "Context Prompt",
+        "wer_normalized": 12.167142857142856,
+        "relative_cost_percent": 100.0
+      },
+      {
+        "modification": "2x Speed",
+        "wer_normalized": 21.269285714285715,
+        "relative_cost_percent": 50.0178205470908
+      },
+      {
+        "modification": "Silence Removed",
+        "wer_normalized": 92.62857142857143,
+        "relative_cost_percent": 83.17740354628887
+      },
+      {
+        "modification": "Combined",
+        "wer_normalized": 135.85642857142858,
+        "relative_cost_percent": 41.61988773055333
+      }
+    ]
+  },
+  "graph_5_language_heatmap": {
+    "title": "Language Performance by Platform (WER %)",
+    "rows": [
+      "English",
+      "Spanish",
+      "French",
+      "German"
+    ],
+    "columns": [
+      "OpenAI Whisper",
+      "Groq Whisper Large v3 Turbo",
+      "Mistral Voxtral Mini"
+    ],
+    "data_matrix": [
+      [
+        9.524,
+        20.436,
+        10.26
+      ],
+      [
+        34.93333333333334,
+        34.28,
+        34.93333333333334
+      ],
+      [
+        10.77,
+        7.243333333333333,
+        9.58
+      ],
+      [
+        14.743333333333334,
+        3.3333333333333335,
+        6.666666666666667
+      ]
+    ],
+    "data_labeled": {
+      "English": {
+        "OpenAI Whisper": 9.524,
+        "Groq Whisper Large v3 Turbo": 20.436,
+        "Mistral Voxtral Mini": 10.26
+      },
+      "Spanish": {
+        "OpenAI Whisper": 34.93333333333334,
+        "Groq Whisper Large v3 Turbo": 34.28,
+        "Mistral Voxtral Mini": 34.93333333333334
+      },
+      "French": {
+        "OpenAI Whisper": 10.77,
+        "Groq Whisper Large v3 Turbo": 7.243333333333333,
+        "Mistral Voxtral Mini": 9.58
+      },
+      "German": {
+        "OpenAI Whisper": 14.743333333333334,
+        "Groq Whisper Large v3 Turbo": 3.3333333333333335,
+        "Mistral Voxtral Mini": 6.666666666666667
+      }
+    }
+  },
+  "graph_6_cost_by_duration": {
+    "title": "Transcription Cost by Audio Duration",
+    "x_axis": "Audio Duration (minutes)",
+    "y_axis": "Cost (cents)",
+    "lines": {
+      "OpenAI Whisper": {
+        "color": "#2ecc71",
+        "cost_per_minute": 0.006,
+        "sample_points": [
+          {
+            "duration_min": 1,
+            "cost_cents": 0.6
+          },
+          {
+            "duration_min": 5,
+            "cost_cents": 3.0
+          },
+          {
+            "duration_min": 10,
+            "cost_cents": 6.0
+          },
+          {
+            "duration_min": 30,
+            "cost_cents": 18.0
+          },
+          {
+            "duration_min": 60,
+            "cost_cents": 36.0
+          }
+        ]
+      },
+      "Groq Whisper Large v3 Turbo": {
+        "color": "#e74c3c",
+        "cost_per_minute": 0.00067,
+        "sample_points": [
+          {
+            "duration_min": 1,
+            "cost_cents": 0.067
+          },
+          {
+            "duration_min": 5,
+            "cost_cents": 0.335
+          },
+          {
+            "duration_min": 10,
+            "cost_cents": 0.67
+          },
+          {
+            "duration_min": 30,
+            "cost_cents": 2.01
+          },
+          {
+            "duration_min": 60,
+            "cost_cents": 4.02
+          }
+        ]
+      },
+      "Mistral Voxtral Mini": {
+        "color": "#3498db",
+        "cost_per_minute": 0.003,
+        "sample_points": [
+          {
+            "duration_min": 1,
+            "cost_cents": 0.3
+          },
+          {
+            "duration_min": 5,
+            "cost_cents": 1.5
+          },
+          {
+            "duration_min": 10,
+            "cost_cents": 3.0
+          },
+          {
+            "duration_min": 30,
+            "cost_cents": 9.0
+          },
+          {
+            "duration_min": 60,
+            "cost_cents": 18.0
+          }
+        ]
+      }
+    }
+  },
+  "table_1_platform_summary": {
+    "title": "Platform Comparison Summary",
+    "columns": [
+      "Platform",
+      "Avg WER (norm)",
+      "Avg WER (raw)",
+      "Speed (x real-time)",
+      "Cost per min",
+      "Cost per hour"
+    ],
+    "rows": [
+      {
+        "platform": "OpenAI Whisper",
+        "wer_normalized": 16.354285714285716,
+        "wer_raw": 4.0007142857142854,
+        "speed": 4.2520110473229416,
+        "cost_per_min": 0.006,
+        "cost_per_hour": 0.36
+      },
+      {
+        "platform": "Groq Whisper Large v3 Turbo",
+        "wer_normalized": 16.910714285714285,
+        "wer_raw": 4.170714285714285,
+        "speed": 16.35164509636095,
+        "cost_per_min": 0.00067,
+        "cost_per_hour": 0.0402
+      },
+      {
+        "platform": "Mistral Voxtral Mini",
+        "wer_normalized": 14.631428571428572,
+        "wer_raw": 3.815714285714286,
+        "speed": 11.423893624115149,
+        "cost_per_min": 0.003,
+        "cost_per_hour": 0.18
+      }
+    ]
+  },
+  "table_2_optimization_impact": {
+    "title": "Optimization Impact",
+    "columns": [
+      "Platform",
+      "Modification",
+      "WER (norm)",
+      "Cost per min",
+      "% Cost Savings",
+      "Worth It?"
+    ],
+    "rows": [
+      {
+        "platform": "Groq Whisper Large v3 Turbo",
+        "modification": "Original",
+        "wer_normalized": 16.910714285714285,
+        "cost_per_min": 0.00067,
+        "cost_savings_pct": 0,
+        "worth_it": "baseline"
+      },
+      {
+        "platform": "Groq Whisper Large v3 Turbo",
+        "modification": "Context Prompt",
+        "wer_normalized": 12.54642857142857,
+        "cost_per_min": 0.00067,
+        "cost_savings_pct": 0.0,
+        "worth_it": "\u2713 Yes"
+      },
+      {
+        "platform": "Groq Whisper Large v3 Turbo",
+        "modification": "2x Speed",
+        "wer_normalized": 24.655,
+        "cost_per_min": 0.00067,
+        "cost_savings_pct": 49.98217945290921,
+        "worth_it": "\u2717 No"
+      },
+      {
+        "platform": "Groq Whisper Large v3 Turbo",
+        "modification": "Silence Removed",
+        "wer_normalized": 71.84928571428571,
+        "cost_per_min": 0.00067,
+        "cost_savings_pct": 16.822596453711142,
+        "worth_it": "\u2717 No"
+      },
+      {
+        "platform": "Groq Whisper Large v3 Turbo",
+        "modification": "Combined",
+        "wer_normalized": 110.94142857142857,
+        "cost_per_min": 0.00067,
+        "cost_savings_pct": 58.38011226944667,
+        "worth_it": "\u2717 No"
+      },
+      {
+        "platform": "Mistral Voxtral Mini",
+        "modification": "Original",
+        "wer_normalized": 14.631428571428572,
+        "cost_per_min": 0.003,
+        "cost_savings_pct": 0,
+        "worth_it": "baseline"
+      },
+      {
+        "platform": "Mistral Voxtral Mini",
+        "modification": "Context Prompt",
+        "wer_normalized": 12.167142857142856,
+        "cost_per_min": 0.003,
+        "cost_savings_pct": 0.0,
+        "worth_it": "\u2713 Yes"
+      },
+      {
+        "platform": "Mistral Voxtral Mini",
+        "modification": "2x Speed",
+        "wer_normalized": 21.269285714285715,
+        "cost_per_min": 0.003,
+        "cost_savings_pct": 49.9821794529092,
+        "worth_it": "\u2717 No"
+      },
+      {
+        "platform": "Mistral Voxtral Mini",
+        "modification": "Silence Removed",
+        "wer_normalized": 92.62857142857143,
+        "cost_per_min": 0.003,
+        "cost_savings_pct": 16.822596453711135,
+        "worth_it": "\u2717 No"
+      },
+      {
+        "platform": "Mistral Voxtral Mini",
+        "modification": "Combined",
+        "wer_normalized": 135.85642857142858,
+        "cost_per_min": 0.003,
+        "cost_savings_pct": 58.38011226944667,
+        "worth_it": "\u2717 No"
+      },
+      {
+        "platform": "OpenAI Whisper",
+        "modification": "Original",
+        "wer_normalized": 16.354285714285716,
+        "cost_per_min": 0.006,
+        "cost_savings_pct": 0,
+        "worth_it": "baseline"
+      },
+      {
+        "platform": "OpenAI Whisper",
+        "modification": "Context Prompt",
+        "wer_normalized": 12.571428571428571,
+        "cost_per_min": 0.006,
+        "cost_savings_pct": 0.0,
+        "worth_it": "\u2713 Yes"
+      },
+      {
+        "platform": "OpenAI Whisper",
+        "modification": "2x Speed",
+        "wer_normalized": 24.720714285714283,
+        "cost_per_min": 0.006,
+        "cost_savings_pct": 49.9821794529092,
+        "worth_it": "\u2717 No"
+      },
+      {
+        "platform": "OpenAI Whisper",
+        "modification": "Silence Removed",
+        "wer_normalized": 74.87857142857143,
+        "cost_per_min": 0.006,
+        "cost_savings_pct": 16.822596453711135,
+        "worth_it": "\u2717 No"
+      },
+      {
+        "platform": "OpenAI Whisper",
+        "modification": "Combined",
+        "wer_normalized": 83.75357142857143,
+        "cost_per_min": 0.006,
+        "cost_savings_pct": 58.38011226944667,
+        "worth_it": "\u2717 No"
+      }
+    ]
+  },
+  "table_3_language_performance": {
+    "title": "Per-Language Performance",
+    "columns": [
+      "Language",
+      "OpenAI Whisper",
+      "Groq Whisper Large v3 Turbo",
+      "Mistral Voxtral Mini",
+      "Best Platform",
+      "WER Difference"
+    ],
+    "rows": [
+      {
+        "language": "English",
+        "openai_wer": 9.524,
+        "groq_wer": 20.436,
+        "mistral_wer": 10.26,
+        "best_platform": "OpenAI Whisper",
+        "wer_difference": -0.7360000000000007
+      },
+      {
+        "language": "Spanish",
+        "openai_wer": 34.93333333333334,
+        "groq_wer": 34.28,
+        "mistral_wer": 34.93333333333334,
+        "best_platform": "Groq Whisper Large v3 Turbo",
+        "wer_difference": -0.653333333333336
+      },
+      {
+        "language": "French",
+        "openai_wer": 10.77,
+        "groq_wer": 7.243333333333333,
+        "mistral_wer": 9.58,
+        "best_platform": "Groq Whisper Large v3 Turbo",
+        "wer_difference": -2.336666666666667
+      },
+      {
+        "language": "German",
+        "openai_wer": 14.743333333333334,
+        "groq_wer": 3.3333333333333335,
+        "mistral_wer": 6.666666666666667,
+        "best_platform": "Groq Whisper Large v3 Turbo",
+        "wer_difference": -3.3333333333333335
+      }
+    ]
+  },
+  "key_findings": {
+    "winner_overall": "Groq Whisper Large v3 Turbo",
+    "winner_rationale": "9x cheaper than OpenAI, 3.8x faster, comparable accuracy",
+    "most_accurate": "Mistral Voxtral Mini",
+    "most_accurate_wer": 14.631428571428572,
+    "optimization_verdict": "Don't use any optimizations - accuracy loss exceeds cost savings",
+    "best_by_language": {
+      "English": "OpenAI Whisper",
+      "Spanish": "Groq Whisper Large v3 Turbo",
+      "French": "Groq Whisper Large v3 Turbo",
+      "German": "Groq Whisper Large v3 Turbo"
+    }
+  }
+}
